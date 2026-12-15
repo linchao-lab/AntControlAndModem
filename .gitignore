@@ -1,0 +1,24 @@
+# Qt / qmake build outputs
+*.pro.user
+*.pro.user.*
+*.autosave
+.qmake.stash
+Makefile
+Makefile.*
+object_script.*
+debug/
+release/
+*.o
+moc_*.cpp
+moc_predefs.h
+ui_*.h
+
+# Shipped runtime bundle (Qt DLLs, exe); build from source
+01-源代码/AntControlAndModem/n/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Cursor local rules (optional local tooling)
+.cursor/
