@@ -1,0 +1,5 @@
+Use this patched installer (zh wizard, upgrade prompt, desktop shortcut on):
+
+E:\lin_workspace\AntControlAndModem\04-安装包\GainsatStationControl-0.1.0-Setup-win64.exe
+
+Built: 2026-12-16 10:38:07
