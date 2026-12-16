@@ -6,7 +6,9 @@
 
 | 目录 | 说明 |
 |------|------|
-| `01-源代码/AntControlAndModem` | Qt 工程源码（`AntControlAndModem.pro`） |
+| `01-源代码/AntControlAndModem` | Qt 5 旧版工程源码（`AntControlAndModem.pro`） |
+| `01-源代码/AntControlAndModemNext` | Qt 6 站控网管重写（CMake / QML） |
+| `04-安装包` | Windows 安装程序（`GainsatStationControl-*-Setup-win64.exe`） |
 | `02-项目初始资料` | 项目初始文档与归档 |
 
 ## 构建要求
