@@ -16,6 +16,10 @@ ui_*.h
 # Shipped runtime bundle (Qt DLLs, exe); build from source
 01-源代码/AntControlAndModem/n/
 
+# AntControlAndModemNext local build / portable dist
+01-源代码/AntControlAndModemNext/build/
+01-源代码/AntControlAndModemNext/dist/
+
 # IDE / editor
 .vscode/
 .idea/
