@@ -1,0 +1,3 @@
+; Simplified Chinese (MessagesFile from repo, see packaging/windows/languages/)
+[Languages]
+Name: "chinesesimplified"; MessagesFile: "@STATION_INNO_ZH_ISL@"
